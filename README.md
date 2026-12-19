@@ -31,6 +31,9 @@ Fora do Claude (por exemplo, no GitHub Pages), o app grava tudo no próprio nave
 - **Android (Chrome):** menu ⋮ → Instalar app (ou Adicionar à tela inicial).
 - **iPhone (Safari):** Compartilhar → Adicionar à Tela de Início.
 
+O arquivo `sw.js` guarda uma cópia para abrir mesmo sem internet (sempre busca a versão nova quando há conexão).
+Para gerar um APK, use https://www.pwabuilder.com com o endereço do site publicado.
+
 O ícone do app está na pasta `icons/` e o `manifest.webmanifest` define nome e cores.
 
 ## Publicar no GitHub Pages
