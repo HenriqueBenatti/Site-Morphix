@@ -16,11 +16,26 @@ Plataforma de gestão para negócios de impressão 3D.
 - `index.html`: aplicativo em um único arquivo (HTML, CSS e JavaScript).
 - `assets/`: logotipo (símbolo, versão horizontal e ícone do app).
 
-## Importante
+## Onde ficam os dados
 
-Os dados (lançamentos, produtos, rolos e fotos) ficam no armazenamento do artefato do Claude.
-Rodando fora do Claude (por exemplo, no GitHub Pages), a interface abre, mas a gravação de dados
-precisa ser adaptada para outro banco de dados.
+Fora do Claude (por exemplo, no GitHub Pages), o app grava tudo no próprio navegador de quem usa
+(IndexedDB), sem conta e sem servidor. Cada pessoa vê só os próprios dados, neste aparelho e neste navegador.
+
+- Faça backups em **Relatórios → Backup dos dados** (exporta e restaura um arquivo JSON, com as fotos).
+- Limpar os dados do navegador apaga as informações. Sem backup, não há como recuperar.
+- Para sincronizar entre aparelhos ou ter contas de usuários, é preciso ligar um banco de dados na nuvem
+  (por exemplo Supabase ou Firebase). A camada de armazenamento está isolada na função `localBackend`.
+
+## Instalar como aplicativo
+
+- **Android (Chrome):** menu ⋮ → Instalar app (ou Adicionar à tela inicial).
+- **iPhone (Safari):** Compartilhar → Adicionar à Tela de Início.
+
+O ícone do app está na pasta `icons/` e o `manifest.webmanifest` define nome e cores.
+
+## Publicar no GitHub Pages
+
+Settings → Pages → Branch `main` → pasta `/ (root)`.
 
 ## Identidade
 
