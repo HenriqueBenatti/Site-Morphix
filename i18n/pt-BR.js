@@ -1,0 +1,27 @@
+window.I18N = window.I18N || {};
+window.I18N['pt-BR'] = {
+  'nav.inicio': 'Início', 'nav.lancar': 'Lançar', 'nav.pedidos': 'Pedidos', 'nav.catalogo': 'Catálogo', 'nav.estoque': 'Estoque',
+  'nav.preco': 'Preços', 'nav.clientes': 'Clientes', 'nav.hist': 'Histórico', 'nav.rel': 'Relatórios', 'nav.conta': 'Conta', 'nav.ajuda': 'Ajuda', 'nav.mais': 'Mais',
+  'common.save': 'Salvar', 'common.cancel': 'Cancelar', 'common.language': 'Idioma', 'common.loading': 'Carregando…',
+  'auth.login.title': 'Entrar na MORPHIX', 'auth.login.sub': 'Acesse sua conta para ver seus dados em qualquer aparelho.',
+  'auth.email': 'E-mail', 'auth.password': 'Senha', 'auth.password2': 'Repita a senha', 'auth.name': 'Seu nome',
+  'auth.login.btn': 'Entrar', 'auth.signup.link': 'Criar conta', 'auth.forgot.link': 'Esqueci minha senha',
+  'auth.signup.title': 'Criar conta', 'auth.signup.sub': 'Grátis para começar. Seus dados ficam protegidos na sua conta.', 'auth.signup.btn': 'Criar conta',
+  'auth.back': 'Voltar para o login',
+  'auth.forgot.title': 'Recuperar senha', 'auth.forgot.sub': 'Informe seu e-mail e enviaremos um link para criar uma nova senha.', 'auth.forgot.btn': 'Enviar link',
+  'auth.sent.signup': 'Confirme seu e-mail', 'auth.sent.signup.txt': 'Enviamos um link de confirmação para {email}. Abra o e-mail, toque no link para ativar a conta e depois volte aqui para entrar.',
+  'auth.sent.forgot': 'Verifique seu e-mail', 'auth.sent.forgot.txt': 'Se existir uma conta com {email}, enviamos um link para criar uma nova senha.',
+  'auth.reset.title': 'Nova senha', 'auth.reset.sub': 'Escolha uma senha nova para a sua conta.', 'auth.reset.btn': 'Salvar nova senha',
+  'auth.local': 'Experimentar sem conta', 'auth.local.hint': 'Sem conta, os dados ficam só neste navegador e não aparecem em outros aparelhos.',
+  'auth.error.title': 'Não foi possível conectar', 'auth.retry': 'Tentar de novo',
+  'auth.err.invalid': 'E-mail ou senha incorretos.', 'auth.err.unconfirmed': 'Confirme seu e-mail antes de entrar. Procure o link na sua caixa de entrada.',
+  'auth.err.exists': 'Não foi possível criar a conta com esses dados. Se você já tem conta, entre ou recupere a senha.',
+  'auth.err.weak': 'A senha precisa ter pelo menos 8 caracteres.', 'auth.err.mismatch': 'As senhas não conferem.', 'auth.err.email': 'Informe um e-mail válido.',
+  'auth.err.name': 'Informe seu nome.', 'auth.err.rate': 'Muitas tentativas. Aguarde alguns minutos e tente de novo.',
+  'auth.err.generic': 'Não foi possível concluir. Tente novamente.', 'auth.err.network': 'Sem conexão com o servidor. Verifique sua internet.',
+  'auth.reset.ok': 'Senha alterada com sucesso.',
+  'conta.title': 'Minha conta', 'conta.profile': 'Perfil', 'conta.name': 'Nome', 'conta.email': 'E-mail', 'conta.lang': 'Idioma',
+  'conta.save': 'Salvar perfil', 'conta.saved': 'Perfil salvo.', 'conta.pass': 'Alterar senha', 'conta.newpass': 'Nova senha', 'conta.pass.btn': 'Alterar senha', 'conta.pass.ok': 'Senha alterada.',
+  'conta.workspace': 'Espaço de trabalho', 'conta.plan': 'Plano', 'conta.logout': 'Sair da conta', 'conta.local': 'Você está usando o app sem conta. Entre para guardar seus dados na nuvem.',
+  'conta.login': 'Entrar ou criar conta'
+};

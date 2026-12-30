@@ -1,7 +1,9 @@
-# MORPHIX SaaS: banco de dados e segurança
+# MORPHIX · Ideas into Objects.
 
-- `supabase/migrations/`: SQL versionado (aplicar de 0001 a 0007).
-- `supabase/tests/run_tests.py`: sobe um PostgreSQL local, simula o Supabase (auth, storage, papéis) e testa RLS, estoque, limites de plano e finanças.
-  Requisitos: `pip install pgserver "psycopg[binary]"`. Execute: `python supabase/tests/run_tests.py`.
-- `docs/01-auditoria-e-plano.md`: auditoria, decisões, status das fases e passo a passo de configuração.
-- `.env.example`: variáveis de ambiente (nunca coloque a `service_role` no frontend).
+Plataforma de gestão para negócios de impressão 3D.
+
+- `index.html`, `i18n/`, `vendor/`, `config.js`, `icons/`, `manifest.webmanifest`, `sw.js`: o site (estático, sem build).
+- `supabase/migrations/`: banco de dados (rodar 0001 a 0008 em ordem). `supabase/tests/run_tests.py`: testes do banco.
+- `docs/`: auditoria, plano e progresso. `.env.example`: variáveis (a chave anon vai em `config.js`; `service_role` nunca no site).
+- Sem `config.js` preenchido, o app funciona em modo local (dados só no navegador).
+- Biblioteca: @supabase/supabase-js 2.121.0 (arquivo em `vendor/`).
