@@ -1,0 +1,27 @@
+window.I18N = window.I18N || {};
+window.I18N['en'] = {
+  'nav.inicio': 'Home', 'nav.lancar': 'Add entry', 'nav.pedidos': 'Orders', 'nav.catalogo': 'Catalog', 'nav.estoque': 'Stock',
+  'nav.preco': 'Pricing', 'nav.clientes': 'Customers', 'nav.hist': 'History', 'nav.rel': 'Reports', 'nav.conta': 'Account', 'nav.ajuda': 'Help', 'nav.mais': 'More',
+  'common.save': 'Save', 'common.cancel': 'Cancel', 'common.language': 'Language', 'common.loading': 'Loading…',
+  'auth.login.title': 'Sign in to HEIATTI', 'auth.login.sub': 'Access your account to see your data on any device.',
+  'auth.email': 'Email', 'auth.password': 'Password', 'auth.password2': 'Repeat password', 'auth.name': 'Your name',
+  'auth.login.btn': 'Sign in', 'auth.signup.link': 'Create account', 'auth.forgot.link': 'Forgot my password',
+  'auth.signup.title': 'Create account', 'auth.signup.sub': 'Free to start. Your data stays protected in your account.', 'auth.signup.btn': 'Create account',
+  'auth.back': 'Back to sign in',
+  'auth.forgot.title': 'Reset password', 'auth.forgot.sub': 'Enter your email and we will send a link to create a new password.', 'auth.forgot.btn': 'Send link',
+  'auth.sent.signup': 'Confirm your email', 'auth.sent.signup.txt': 'We sent a confirmation link to {email}. Open the email, tap the link to activate your account, then come back here to sign in.',
+  'auth.sent.forgot': 'Check your email', 'auth.sent.forgot.txt': 'If an account exists for {email}, we sent a link to create a new password.',
+  'auth.reset.title': 'New password', 'auth.reset.sub': 'Choose a new password for your account.', 'auth.reset.btn': 'Save new password',
+  'auth.local': 'Try without an account', 'auth.local.hint': 'Without an account, data stays only in this browser and does not show on other devices.',
+  'auth.error.title': 'Could not connect', 'auth.retry': 'Try again',
+  'auth.err.invalid': 'Incorrect email or password.', 'auth.err.unconfirmed': 'Confirm your email before signing in. Look for the link in your inbox.',
+  'auth.err.exists': 'We could not create the account with these details. If you already have one, sign in or reset your password.',
+  'auth.err.weak': 'The password must have at least 8 characters.', 'auth.err.mismatch': 'The passwords do not match.', 'auth.err.email': 'Enter a valid email.',
+  'auth.err.name': 'Enter your name.', 'auth.err.rate': 'Too many attempts. Wait a few minutes and try again.',
+  'auth.err.generic': 'Could not complete. Please try again.', 'auth.err.network': 'No connection to the server. Check your internet.',
+  'auth.reset.ok': 'Password changed successfully.',
+  'conta.title': 'My account', 'conta.profile': 'Profile', 'conta.name': 'Name', 'conta.email': 'Email', 'conta.lang': 'Language',
+  'conta.save': 'Save profile', 'conta.saved': 'Profile saved.', 'conta.pass': 'Change password', 'conta.newpass': 'New password', 'conta.pass.btn': 'Change password', 'conta.pass.ok': 'Password changed.',
+  'conta.workspace': 'Workspace', 'conta.plan': 'Plan', 'conta.logout': 'Sign out', 'conta.local': 'You are using the app without an account. Sign in to keep your data in the cloud.',
+  'conta.login': 'Sign in or create account'
+};

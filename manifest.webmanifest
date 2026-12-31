@@ -1,13 +1,13 @@
 {
-  "name": "MORPHIX",
-  "short_name": "MORPHIX",
-  "description": "Gestão para negócios de impressão 3D",
+  "name": "HEIATTI",
+  "short_name": "HEIATTI",
+  "description": "Gestão para negócios de impressão 3D. Ideias que ganham forma.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#111820",
-  "theme_color": "#111820",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "lang": "pt-BR",
   "icons": [
     {
